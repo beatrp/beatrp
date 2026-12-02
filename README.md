@@ -30,20 +30,6 @@
 
 </div>
 
-## 📂 Projetos
-
-Estes são os meus projetos mais atuais:
-
-<div align="center">
-
-<a href="https://github.com/beatrp/QRStudy"><img src="assets/qrstudy.svg" width="260" height="120" alt="QRStudy" /></a>
-<a href="https://github.com/beatrp/QRStudyPrototype"><img src="assets/qrstudyprototype.svg" width="260" height="120" alt="QRStudyPrototype" /></a>
-<a href="https://github.com/beatrp/QRStudyAdminPrototype"><img src="assets/qrstudyadminprototype.svg" width="260" height="120" alt="QRStudyAdminPrototype" /></a>
-
-</div>
-
-Confira também [meus outros repositórios](https://github.com/beatrp?tab=repositories).
-
 <div align="center">
 
 <br/>
